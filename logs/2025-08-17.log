@@ -1,0 +1,240 @@
+2025-08-17 09:14:26,569 [ERROR] module 'ta' has no attribute 'atr'
+Traceback (most recent call last):
+  File "C:\Users\yizho\PycharmProjects\币安项目\ml_model.py", line 13, in __init__
+    self.model = joblib.load("vol_model.pkl")
+                 ~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\yizho\PycharmProjects\币安项目\.venv\Lib\site-packages\joblib\numpy_pickle.py", line 735, in load
+    with open(filename, "rb") as f:
+         ~~~~^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'vol_model.pkl'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\yizho\PycharmProjects\币安项目\main.py", line 6, in <module>
+    TriStrategy().run()
+    ~~~~~~~~~~~^^
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 36, in __init__
+    self.vol = VolPredictor()
+               ~~~~~~~~~~~~^^
+  File "C:\Users\yizho\PycharmProjects\币安项目\ml_model.py", line 15, in __init__
+    self.train_dummy()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\yizho\PycharmProjects\币安项目\ml_model.py", line 26, in train_dummy
+    df["atr"] = ta.atr(df["high"], df["low"], df["close"], length=14)
+                ^^^^^^
+AttributeError: module 'ta' has no attribute 'atr'
+2025-08-17 09:16:11,597 [ERROR] sklearn needs to be installed in order to use this module
+Traceback (most recent call last):
+  File "C:\Users\yizho\PycharmProjects\币安项目\ml_model.py", line 14, in __init__
+    self.model = joblib.load("vol_model.pkl")
+                 ~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\yizho\PycharmProjects\币安项目\.venv\Lib\site-packages\joblib\numpy_pickle.py", line 735, in load
+    with open(filename, "rb") as f:
+         ~~~~^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'vol_model.pkl'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\yizho\PycharmProjects\币安项目\main.py", line 6, in <module>
+    TriStrategy().run()
+    ~~~~~~~~~~~^^
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 36, in __init__
+    self.vol = VolPredictor()
+               ~~~~~~~~~~~~^^
+  File "C:\Users\yizho\PycharmProjects\币安项目\ml_model.py", line 16, in __init__
+    self.train_dummy()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\yizho\PycharmProjects\币安项目\ml_model.py", line 31, in train_dummy
+    self.model = XGBRegressor(n_estimators=200, max_depth=4).fit(
+                 ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\yizho\PycharmProjects\币安项目\.venv\Lib\site-packages\xgboost\core.py", line 729, in inner_f
+    return func(**kwargs)
+  File "C:\Users\yizho\PycharmProjects\币安项目\.venv\Lib\site-packages\xgboost\sklearn.py", line 1880, in __init__
+    super().__init__(objective=objective, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\yizho\PycharmProjects\币安项目\.venv\Lib\site-packages\xgboost\core.py", line 729, in inner_f
+    return func(**kwargs)
+  File "C:\Users\yizho\PycharmProjects\币安项目\.venv\Lib\site-packages\xgboost\sklearn.py", line 772, in __init__
+    raise ImportError(
+        "sklearn needs to be installed in order to use this module"
+    )
+ImportError: sklearn needs to be installed in order to use this module
+2025-08-17 09:17:10,283 [ERROR] module 'ta' has no attribute 'atr'
+Traceback (most recent call last):
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 110, in run
+    side, sl, tp = self.signal(sym)
+                   ~~~~~~~~~~~^^^^^
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 69, in signal
+    atr = ta.atr(df["h"], df["l"], df["c"], length=14).iloc[-1]
+          ^^^^^^
+AttributeError: module 'ta' has no attribute 'atr'
+2025-08-17 09:17:11,710 [ERROR] module 'ta' has no attribute 'atr'
+Traceback (most recent call last):
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 110, in run
+    side, sl, tp = self.signal(sym)
+                   ~~~~~~~~~~~^^^^^
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 69, in signal
+    atr = ta.atr(df["h"], df["l"], df["c"], length=14).iloc[-1]
+          ^^^^^^
+AttributeError: module 'ta' has no attribute 'atr'
+2025-08-17 09:17:13,040 [ERROR] module 'ta' has no attribute 'atr'
+Traceback (most recent call last):
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 110, in run
+    side, sl, tp = self.signal(sym)
+                   ~~~~~~~~~~~^^^^^
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 69, in signal
+    atr = ta.atr(df["h"], df["l"], df["c"], length=14).iloc[-1]
+          ^^^^^^
+AttributeError: module 'ta' has no attribute 'atr'
+2025-08-17 09:17:14,352 [ERROR] module 'ta' has no attribute 'atr'
+Traceback (most recent call last):
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 110, in run
+    side, sl, tp = self.signal(sym)
+                   ~~~~~~~~~~~^^^^^
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 69, in signal
+    atr = ta.atr(df["h"], df["l"], df["c"], length=14).iloc[-1]
+          ^^^^^^
+AttributeError: module 'ta' has no attribute 'atr'
+2025-08-17 09:17:15,852 [ERROR] module 'ta' has no attribute 'atr'
+Traceback (most recent call last):
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 110, in run
+    side, sl, tp = self.signal(sym)
+                   ~~~~~~~~~~~^^^^^
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 69, in signal
+    atr = ta.atr(df["h"], df["l"], df["c"], length=14).iloc[-1]
+          ^^^^^^
+AttributeError: module 'ta' has no attribute 'atr'
+2025-08-17 09:17:17,216 [ERROR] module 'ta' has no attribute 'atr'
+Traceback (most recent call last):
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 110, in run
+    side, sl, tp = self.signal(sym)
+                   ~~~~~~~~~~~^^^^^
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 69, in signal
+    atr = ta.atr(df["h"], df["l"], df["c"], length=14).iloc[-1]
+          ^^^^^^
+AttributeError: module 'ta' has no attribute 'atr'
+2025-08-17 09:17:18,733 [ERROR] module 'ta' has no attribute 'atr'
+Traceback (most recent call last):
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 110, in run
+    side, sl, tp = self.signal(sym)
+                   ~~~~~~~~~~~^^^^^
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 69, in signal
+    atr = ta.atr(df["h"], df["l"], df["c"], length=14).iloc[-1]
+          ^^^^^^
+AttributeError: module 'ta' has no attribute 'atr'
+2025-08-17 09:17:20,051 [ERROR] module 'ta' has no attribute 'atr'
+Traceback (most recent call last):
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 110, in run
+    side, sl, tp = self.signal(sym)
+                   ~~~~~~~~~~~^^^^^
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 69, in signal
+    atr = ta.atr(df["h"], df["l"], df["c"], length=14).iloc[-1]
+          ^^^^^^
+AttributeError: module 'ta' has no attribute 'atr'
+2025-08-17 09:17:21,397 [ERROR] module 'ta' has no attribute 'atr'
+Traceback (most recent call last):
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 110, in run
+    side, sl, tp = self.signal(sym)
+                   ~~~~~~~~~~~^^^^^
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 69, in signal
+    atr = ta.atr(df["h"], df["l"], df["c"], length=14).iloc[-1]
+          ^^^^^^
+AttributeError: module 'ta' has no attribute 'atr'
+2025-08-17 09:17:22,833 [ERROR] module 'ta' has no attribute 'atr'
+Traceback (most recent call last):
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 110, in run
+    side, sl, tp = self.signal(sym)
+                   ~~~~~~~~~~~^^^^^
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 69, in signal
+    atr = ta.atr(df["h"], df["l"], df["c"], length=14).iloc[-1]
+          ^^^^^^
+AttributeError: module 'ta' has no attribute 'atr'
+2025-08-17 09:17:24,199 [ERROR] module 'ta' has no attribute 'atr'
+Traceback (most recent call last):
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 110, in run
+    side, sl, tp = self.signal(sym)
+                   ~~~~~~~~~~~^^^^^
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 69, in signal
+    atr = ta.atr(df["h"], df["l"], df["c"], length=14).iloc[-1]
+          ^^^^^^
+AttributeError: module 'ta' has no attribute 'atr'
+2025-08-17 09:17:25,539 [ERROR] module 'ta' has no attribute 'atr'
+Traceback (most recent call last):
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 110, in run
+    side, sl, tp = self.signal(sym)
+                   ~~~~~~~~~~~^^^^^
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 69, in signal
+    atr = ta.atr(df["h"], df["l"], df["c"], length=14).iloc[-1]
+          ^^^^^^
+AttributeError: module 'ta' has no attribute 'atr'
+2025-08-17 09:17:27,033 [ERROR] module 'ta' has no attribute 'atr'
+Traceback (most recent call last):
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 110, in run
+    side, sl, tp = self.signal(sym)
+                   ~~~~~~~~~~~^^^^^
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 69, in signal
+    atr = ta.atr(df["h"], df["l"], df["c"], length=14).iloc[-1]
+          ^^^^^^
+AttributeError: module 'ta' has no attribute 'atr'
+2025-08-17 09:17:28,373 [ERROR] module 'ta' has no attribute 'atr'
+Traceback (most recent call last):
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 110, in run
+    side, sl, tp = self.signal(sym)
+                   ~~~~~~~~~~~^^^^^
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 69, in signal
+    atr = ta.atr(df["h"], df["l"], df["c"], length=14).iloc[-1]
+          ^^^^^^
+AttributeError: module 'ta' has no attribute 'atr'
+2025-08-17 09:17:29,931 [ERROR] module 'ta' has no attribute 'atr'
+Traceback (most recent call last):
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 110, in run
+    side, sl, tp = self.signal(sym)
+                   ~~~~~~~~~~~^^^^^
+  File "C:\Users\yizho\PycharmProjects\币安项目\strategy.py", line 69, in signal
+    atr = ta.atr(df["h"], df["l"], df["c"], length=14).iloc[-1]
+          ^^^^^^
+AttributeError: module 'ta' has no attribute 'atr'
+2025-08-17 09:17:32,488 [ERROR] kill-switch BTCUSDT: binance {"code":-4061,"msg":"Order's position side does not match user's setting."}
+2025-08-17 09:19:23,729 [ERROR] [Errno 11001] getaddrinfo failed - goodbye
+2025-08-17 09:19:24,884 [WARNING] funding retry 1/5: 'binance' object has no attribute 'fapiPublic_get_premiumindex'
+2025-08-17 09:19:26,885 [WARNING] funding retry 2/5: 'binance' object has no attribute 'fapiPublic_get_premiumindex'
+2025-08-17 09:19:30,886 [WARNING] funding retry 3/5: 'binance' object has no attribute 'fapiPublic_get_premiumindex'
+2025-08-17 09:19:38,887 [WARNING] funding retry 4/5: 'binance' object has no attribute 'fapiPublic_get_premiumindex'
+2025-08-17 09:19:54,888 [WARNING] funding retry 5/5: 'binance' object has no attribute 'fapiPublic_get_premiumindex'
+2025-08-17 09:20:26,888 [ERROR] funding exhausted → kill-switch
+2025-08-17 09:20:28,885 [ERROR] kill-switch BTCUSDT: binance {"code":-4061,"msg":"Order's position side does not match user's setting."}
+2025-08-17 09:21:18,257 [ERROR] [Errno 11001] getaddrinfo failed - goodbye
+2025-08-17 09:22:20,524 [ERROR] kill-switch BTCUSDT: binance {"code":-4061,"msg":"Order's position side does not match user's setting."}
+2025-08-17 09:22:50,253 [ERROR] [Errno 11001] getaddrinfo failed - goodbye
+2025-08-17 09:27:15,536 [ERROR] kill-switch BTCUSDT: binance {"code":-4061,"msg":"Order's position side does not match user's setting."}
+2025-08-17 09:27:26,741 [ERROR] [Errno 11001] getaddrinfo failed - goodbye
+2025-08-17 09:34:41,622 [ERROR] kill-switch BTCUSDT: binance {"code":-4061,"msg":"Order's position side does not match user's setting."}
+2025-08-17 09:35:42,104 [ERROR] [Errno 11001] getaddrinfo failed - goodbye
+2025-08-17 09:38:50,594 [ERROR] kill-switch BTCUSDT: binance {"code":-4061,"msg":"Order's position side does not match user's setting."}
+2025-08-17 09:38:56,069 [WARNING] python-dotenv could not parse statement starting at line 9
+2025-08-17 09:39:02,423 [ERROR] [Errno 11001] getaddrinfo failed - goodbye
+2025-08-17 09:39:49,518 [ERROR] kill-switch BTCUSDT: binance {"code":-4061,"msg":"Order's position side does not match user's setting."}
+2025-08-17 09:40:00,201 [WARNING] python-dotenv could not parse statement starting at line 7
+2025-08-17 09:40:00,201 [WARNING] python-dotenv could not parse statement starting at line 8
+2025-08-17 09:40:06,502 [ERROR] [Errno 11001] getaddrinfo failed - goodbye
+2025-08-17 09:42:43,847 [ERROR] kill-switch BTCUSDT: binance {"code":-4061,"msg":"Order's position side does not match user's setting."}
+2025-08-17 09:44:50,196 [WARNING] balance retry 1/5: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1755395070110&recvWindow=10000&signature=8fb820f7078d1b8d445ca7628dfeeefbb878a143f17311b91a3211596fb3fdb2
+2025-08-17 09:45:12,210 [WARNING] balance retry 2/5: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1755395092196&recvWindow=10000&signature=b82e57b9e1b67e2d584820c3ccb3c1d43273d161440bbbcfcf835c4488dfb021
+2025-08-17 09:45:36,238 [WARNING] balance retry 3/5: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1755395116211&recvWindow=10000&signature=04298efca9e1f45a280352996ea1f342def961496dda2819dd46b26d0c243746
+2025-08-17 09:46:04,243 [WARNING] balance retry 4/5: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1755395144239&recvWindow=10000&signature=c7866c18a74de78aca5ee2e382a3903c1713e39b9491a1d59ca0d28aff382deb
+2025-08-17 09:46:40,268 [WARNING] balance retry 5/5: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1755395180243&recvWindow=10000&signature=8c5aa175de39a5fe53693414cead3d7c8302d65e39eafb0e339b0f21b8d5896e
+2025-08-17 09:47:12,268 [ERROR] balance exhausted → kill-switch
+2025-08-17 09:47:32,306 [ERROR] kill-switch BTCUSDT: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1755395232269&recvWindow=10000&signature=278299fec704bb589745af08a09e126d08fe8ef8300cc48d2be4cc78ce30e939
+2025-08-17 09:47:52,318 [ERROR] kill-switch ETHUSDT: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1755395252306&recvWindow=10000&signature=87390fce1c0a3948dd69a446b5bac8bf07817fb9bd174186ff11890a5f6afaf4
+2025-08-17 09:48:12,330 [ERROR] kill-switch DOGEUSDT: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1755395272318&recvWindow=10000&signature=60d0518867a88df303142f5fc0a7945d63298030400aefca073c6e23a4115b38
+2025-08-17 10:03:27,788 [WARNING] balance retry 1/5: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1755396207413&recvWindow=10000&signature=b0f1d45f73e29d1406108cd971ed74d9a3ea2ad6fbf34873a7c6cf201815f937
+2025-08-17 10:03:30,301 [WARNING] balance retry 2/5: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1755396209789&recvWindow=10000&signature=5b7781e0e9e919e3e965c5be5791c9de6d5ade3c16cf9da902788757c4543837
+2025-08-17 10:03:34,774 [WARNING] balance retry 3/5: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1755396214302&recvWindow=10000&signature=dd764c10ec75fe3e24c7b764ee5746706698367bce8b2dc0eba43f942c066db6
+2025-08-17 10:03:43,063 [WARNING] balance retry 4/5: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1755396222775&recvWindow=10000&signature=016dd5e354ce6b7e43933171977ae186e286760a5a0dee8310b53adea8ecaa46
+2025-08-17 10:03:59,287 [WARNING] balance retry 5/5: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1755396239064&recvWindow=10000&signature=d59c58b0061d77ca97cad44d655338c1d0abc331c7e3b1147dcb5ab47e3e7534
+2025-08-17 10:04:31,288 [ERROR] balance exhausted → kill-switch
+2025-08-17 10:04:31,829 [ERROR] kill-switch BTCUSDT: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1755396271288&recvWindow=10000&signature=1b83968416cffd8ab76ea05af7d92b6b0ae63ba3a186a9a28a226147e3a35849
+2025-08-17 10:04:32,163 [ERROR] kill-switch ETHUSDT: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1755396271829&recvWindow=10000&signature=95d02bd90e4ecdd372fe807ca574e392b8390a242689784374ca734e06412851
+2025-08-17 10:04:33,466 [ERROR] kill-switch DOGEUSDT: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1755396272164&recvWindow=10000&signature=92a780425b24df09e00244ea172ecef764bfec542cc419e8a3208f3ee0c4aed9
